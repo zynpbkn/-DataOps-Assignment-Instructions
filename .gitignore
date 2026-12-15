@@ -1,0 +1,24 @@
+# Gizli bilgiler
+.env
+*.pem
+*.key
+*.crt
+
+# Veri dosyaları (veri RustFS'te durur, repoda sadece kod olur)
+*.csv
+
+# Airflow ortam klasörleri
+config/
+logs/
+plugins/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör ve işletim sistemi
+.vscode/
+.idea/
+.DS_Store
